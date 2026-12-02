@@ -1,0 +1,13 @@
+body{
+    background-color: black;
+}
+
+h1{
+    color: rgb(238, 125, 226);
+    font-size: 40px;
+}
+
+p {
+    color: blue;
+    font-size: 25px;
+}
